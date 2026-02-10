@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.weather-app {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.search input {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.search button {
+    padding: 8px;
+    margin: 5px;
+    border: none;
+    background: #4caf50;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.search button:hover {
+    background: #45a049;
+}
+
+.weather-info p {
+    margin: 5px 0;
+    font-size: 16px;
+}
